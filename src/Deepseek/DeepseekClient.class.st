@@ -43,3 +43,15 @@ DeepseekClient >> generateResponseWithModel: aString messages: aCollection instr
 		format: aFormat;
 		perform 
 ]
+
+{ #category : 'as yet unclassified' }
+DeepseekClient >> sgenerateResponseWithModel: aString messages: aCollection instructions: anInstruction tools: aCollectionOfTools andFormat: aFormat [
+	^ DeepseekAIGenerateResponseAPICommand new
+		client: self;
+		model: aString;
+		messages: aCollection;
+		instructions: anInstruction;
+		tools: aCollectionOfTools;
+		format: aFormat;
+		perform 
+]
